@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #f5f5f5;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #333;
+      }
+
+      /* Image 1: 5px border */
+      .image1 {
+        border: 5px solid #333;
+        margin: 20px 0;
+      }
+
+      /* Image 2: 100x100px with anchor tag */
+      .image2 {
+        width: 100px;
+        height: 100px;
+        margin: 20px 0;
+      }
+
+      .image2-container {
+        margin: 20px 0;
+      }
+
+      /* Image 3: Aligned left */
+      .image3 {
+        float: left;
+        margin: 0 20px 20px 0;
+      }
+
+      /* Image 4: 50px margin/padding */
+      .image4 {
+        margin: 50px;
+        clear: both;
+      }
+
+      .text-section {
+        clear: both;
+        margin-top: 20px;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Image Gallery Exercise</h1>
+
+      <!-- Image 1: With 5px border -->
+      <div>
+        <h2>Image 1 - With Border</h2>
+        <img src="image1.jpg" alt="Image 1" class="image1" />
+        <p>This image has a 5px solid border applied.</p>
+      </div>
+
+      <!-- Image 2: Resized to 100x100px with anchor tag -->
+      <div class="image2-container">
+        <h2>Image 2 - Resized with Link</h2>
+        <a href="image2.jpg" target="_blank">
+          <img src="image2.jpg" alt="Image 2" class="image2" />
+        </a>
+        <p>Click the image above to view the original size.</p>
+      </div>
+
+      <!-- Image 3: Aligned left with text wrapping -->
+      <div>
+        <h2>Image 3 - Left Aligned</h2>
+        <img src="image3.jpg" alt="Image 3" class="image3" />
+        <div class="text-section">
+          <p>
+            This image is aligned to the left side of the page. The text flows
+            around it, demonstrating proper alignment and text wrapping. You can
+            add more content here to see how the layout responds.
+          </p>
+          <p>
+            The image maintains its position on the left while content continues
+            to flow naturally around it.
+          </p>
+        </div>
+      </div>
+
+      <!-- Image 4: With 50px margin -->
+      <div class="image4">
+        <h2>Image 4 - With Spacing</h2>
+        <img src="image4.jpg" alt="Image 4" />
+        <p>
+          This image has 50px spacing (margin) applied both horizontally and
+          vertically.
+        </p>
+      </div>
+    </div>
+    （ ● ◡ ● ）
+  </body>
+</html>

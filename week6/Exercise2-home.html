@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Navigation Exercise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        
+        .logo-section {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .google-logo {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .google-logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .nav-section {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .nav-section h2 {
+            color: #333;
+        }
+        
+        .nav-section a {
+            display: block;
+            margin: 10px 0;
+            color: #0066cc;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        
+        .nav-section a:hover {
+            text-decoration: underline;
+            color: #004999;
+        }
+        
+        .content {
+            line-height: 1.8;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Home Page</h1>
+        
+        <!-- Google Logo Section -->
+        <div class="logo-section">
+            <a href="https://www.google.com" target="_blank">
+                <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" 
+                     alt="Google Logo" 
+                     class="google-logo"
+                     width="400"
+                     height="100">
+            </a>
+            <p>Click the Google logo to visit Google</p>
+        </div>
+        
+        <!-- Navigation Section -->
+        <div class="nav-section">
+            <h2>Navigation Links to About Page</h2>
+            <a href="Exercise2-about.html">Link 1: Go to Beginning of About Page</a>
+            <a href="Exercise2-about.html#contact">Link 2: Go to Contact Information Section</a>
+        </div>
+        
+        <!-- Content Section -->
+        <div class="content">
+            <h2>About This Page</h2>
+            <p>This page allows user to go to google.com by clicking the Logo.Pretty cool!!!</p>
+        </div>
+    </div>
+</body>
+</html>
